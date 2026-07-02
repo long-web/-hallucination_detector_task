@@ -1,0 +1,31 @@
+{
+  "total": 20,
+  "tp": 18,
+  "fp": 0,
+  "tn": 2,
+  "fn": 0,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "category_accuracy": 0.9,
+  "severity_accuracy": 0.9,
+  "false_positives": [],
+  "false_negatives": [],
+  "category_mismatches": [
+    {
+      "id": "h02",
+      "gt_category": "事实编造",
+      "pred_category": "政策扭曲",
+      "gt_type_original": "参数编造",
+      "pred_reason": "回复将蓝牙版本从5.0错误陈述为5.3，将单设备连接改为多设备连接，延迟从约80ms降低到40ms，与知识库参数严重不符。"
+    },
+    {
+      "id": "h04",
+      "gt_category": "政策扭曲",
+      "pred_category": "事实编造",
+      "gt_type_original": "政策偏差",
+      "pred_reason": "知识库明确'暂不支持纸质发票'，客服回复却称'支持电子发票和纸质发票'，凭空编造了不存在的服务选项，可能误导用户在下单时备注，实际无法获得纸质发票。"
+    }
+  ]
+}
